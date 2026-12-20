@@ -44,6 +44,35 @@
       <button class="deck-btn next" type="button" aria-label="Следующий слайд">›</button>
     </div>
     <p class="deck-count"><span id="deck-n">1</span> / 6</p>
+    <section class="kp" id="kp">
+      <div class="kp-head">
+        <h2 class="docs-title">КП</h2>
+        <a class="deck-dl" href="assets/pitch/kp.pdf" target="_blank" rel="noopener">Скачать PDF</a>
+      </div>
+      <div class="kp-body">
+        <p class="kp-eyebrow">Коммерческое предложение инвестору · декабрь 2026</p>
+        <h3 class="kp-h">Daiyn Bol — подготовка к ЕНТ в приложении</h3>
+        <p class="kp-lead">Приложение уже в App Store и Google Play: больше 1000 уроков на русском и казахском, пробные ЕНТ, свой сервер, админ-панель и кабинет блогера. Первые ученики уже платят.</p>
+        <div class="kp-nums">
+          <div class="kp-num accent"><small>Ищем</small><b>2 000 000 ₸</b><span>≈ $4 255</span></div>
+          <div class="kp-num"><small>Инвестор получает</small><b>30%</b><span>доли в ТОО</span></div>
+          <div class="kp-num"><small>Цель за 2 месяца</small><b>500</b><span>платящих учеников (сейчас 3)</span></div>
+        </div>
+        <table class="kp-table">
+          <tr><td>Оценка до инвестиций</td><td>≈ 4 670 000 ₸ ≈ $9 900</td></tr>
+          <tr><td>Оценка после инвестиций</td><td>≈ 6 670 000 ₸ ≈ $14 200</td></tr>
+          <tr><td>Куда идут деньги</td><td>100% — маркетинг: Instagram, Threads, YouTube, YouTube Shorts, TikTok, таргет в Instagram</td></tr>
+          <tr><td>Цена привлечения платящего (CAC)</td><td>≈ 4 000 ₸ ≈ $8,5</td></tr>
+          <tr><td>Доход с ученика за всё время (LTV)</td><td>≈ 7 070 ₸ ≈ $15</td></tr>
+          <tr><td>LTV / CAC</td><td>≈ 1,8 — каждый вложенный 1 ₸ возвращает 1,8 ₸</td></tr>
+          <tr><td>Окупаемость рекламы</td><td>~1 месяц: первая оплата покрывает CAC</td></tr>
+          <tr><td>Прибыль с маркетинга на 500 учениках</td><td>≈ 1 530 000 ₸ ≈ $3 250</td></tr>
+          <tr><td>Постоянные расходы</td><td>сервер $50–70 в месяц, зарплат нет</td></tr>
+        </table>
+        <p class="kp-note">Продление 40% и покупка у 4% скачавших — допущения: продлений ещё не было. Курс 470 ₸ за $1. Подробный расчёт — в документах ниже.</p>
+        <p class="kp-contact">Связаться: <a href="tel:+77787943760">+7 778 794 3760</a></p>
+      </div>
+    </section>
     <h2 class="docs-title">Документы</h2>
     <div class="docs">
       <a class="doc" href="assets/pitch/financial-model.xlsx" download><b>Финансовая модель</b><small>Excel · скачивается</small></a>
@@ -75,6 +104,24 @@
 .doc { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 16px; background: var(--card); color: var(--ink); }
 .doc:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
 .doc small { color: var(--muted); font-size: 14px; }
+.kp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.kp-body { background: #fff; border-radius: 20px; box-shadow: 0 8px 32px rgba(0,0,0,.08); padding: 36px; }
+.kp-eyebrow { color: #1C8FFD; font-weight: 700; font-size: 14px; margin: 0 0 8px; }
+.kp-h { font-size: 28px; font-weight: 800; margin: 0 0 12px; }
+.kp-lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; max-width: 760px; }
+.kp-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.kp-num { background: var(--card); border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; }
+.kp-num b { font-size: 30px; font-weight: 800; }
+.kp-num small, .kp-num span { color: var(--muted); font-size: 14px; font-weight: 600; }
+.kp-num.accent { background: linear-gradient(180deg, #49A5FD, #1C8FFD 55%, #1672CA); color: #fff; }
+.kp-num.accent small, .kp-num.accent span { color: rgba(255,255,255,.85); }
+.kp-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.kp-table td { padding: 10px 0; border-top: 1px solid #e6ebf1; vertical-align: top; }
+.kp-table td:first-child { color: var(--muted); width: 42%; padding-right: 16px; }
+.kp-table td:last-child { font-weight: 600; }
+.kp-note { color: var(--muted); font-size: 13px; margin: 16px 0 0; }
+.kp-contact { font-weight: 700; margin: 16px 0 0; }
+@media (max-width: 600px) { .kp-body { padding: 20px; } .kp-table td { display: block; width: auto; padding: 4px 0; } .kp-table td:first-child { border-top: 1px solid #e6ebf1; padding-top: 10px; } .kp-table td:last-child { border-top: 0; } }
 </style>
 <script>
 (function () {
