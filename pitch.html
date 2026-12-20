@@ -36,7 +36,7 @@
   <div class="wrap">
     <div class="deck-head">
       <h1 class="deck-title">PitchDeck</h1>
-      <a class="deck-dl" href="assets/pitch/Daiyn_Bol_pitch.pdf" download>Скачать PDF</a>
+      <a class="deck-dl" href="assets/pitch/pitch-deck.pdf" target="_blank" rel="noopener">Скачать PDF</a>
     </div>
     <div class="deck-stage">
       <img id="deck-img" src="assets/pitch/slide-1.webp" alt="Слайд 1 из 6" width="1440" height="810">
@@ -44,6 +44,16 @@
       <button class="deck-btn next" type="button" aria-label="Следующий слайд">›</button>
     </div>
     <p class="deck-count"><span id="deck-n">1</span> / 6</p>
+    <h2 class="docs-title">Документы</h2>
+    <div class="docs">
+      <a class="doc" href="assets/pitch/financial-model.xlsx" download><b>Финансовая модель</b><small>Excel · скачивается</small></a>
+      <a class="doc" href="assets/pitch/market-sizing.pdf" target="_blank" rel="noopener"><b>Размер рынка</b><small>Market Sizing · PDF</small></a>
+      <a class="doc" href="assets/pitch/tech-overview.pdf" target="_blank" rel="noopener"><b>Как устроен продукт</b><small>Tech Overview · PDF</small></a>
+      <a class="doc" href="assets/pitch/unit-economics.pdf" target="_blank" rel="noopener"><b>Экономика ученика</b><small>Unit Economics · PDF</small></a>
+      <a class="doc" href="assets/pitch/founders.pdf" target="_blank" rel="noopener"><b>Основатели</b><small>Founders · PDF</small></a>
+      <a class="doc" href="assets/pitch/cap-table.pdf" target="_blank" rel="noopener"><b>Владельцы компании</b><small>Cap Table · PDF</small></a>
+      <a class="doc" href="assets/pitch/valuation.pdf" target="_blank" rel="noopener"><b>Оценка компании</b><small>Valuation · PDF</small></a>
+    </div>
   </div>
 </main>
 <style>
@@ -60,6 +70,11 @@
 .deck-btn.prev { left: 0; text-align: left; padding-left: 12px; }
 .deck-btn.next { right: 0; text-align: right; padding-right: 12px; }
 .deck-count { text-align: center; color: var(--muted); font-weight: 600; margin-top: 16px; }
+.docs-title { font-size: 24px; font-weight: 800; margin: 48px 0 16px; }
+.docs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.doc { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 16px; background: var(--card); color: var(--ink); }
+.doc:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.doc small { color: var(--muted); font-size: 14px; }
 </style>
 <script>
 (function () {
