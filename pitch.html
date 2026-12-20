@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PitchDeck — Daiyn Bol</title>
+<meta name="description" content="Подготовка к ЕНТ шаг за шагом: уроки, задачи и экзамены разделов на карте-горе.">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" href="/favicon-120.png" type="image/png" sizes="120x120">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css?v=20261112">
+<script src="assets/lang.js?v=20261103"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <img class="logo-mark" src="assets/img/logo.webp" alt="">
+      Daiyn Bol
+    </a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="pitch.html" aria-current="page">PitchDeck</a>
+    </nav>
+    <a class="cab-link" href="/cabinet/"><span class="cab-link-full">Личный кабинет</span><span class="cab-link-short">Кабинет</span></a>
+    <div class="lang-pill" role="group" aria-label="Тіл / Язык">
+      <a href="contacts.html" hreflang="ru" data-lang="ru" aria-current="true">RU</a>
+      <a href="contacts-kk.html" hreflang="kk">ҚАЗ</a>
+    </div>
+  </div>
+</header>
+
+<main class="deck">
+  <div class="wrap">
+    <div class="deck-head">
+      <h1 class="deck-title">PitchDeck</h1>
+      <a class="deck-dl" href="assets/pitch/Daiyn_Bol_pitch.pdf" download>Скачать PDF</a>
+    </div>
+    <div class="deck-stage">
+      <img id="deck-img" src="assets/pitch/slide-1.webp" alt="Слайд 1 из 6" width="1440" height="810">
+      <button class="deck-btn prev" type="button" aria-label="Предыдущий слайд">‹</button>
+      <button class="deck-btn next" type="button" aria-label="Следующий слайд">›</button>
+    </div>
+    <p class="deck-count"><span id="deck-n">1</span> / 6</p>
+  </div>
+</main>
+<style>
+.deck { padding: 32px 0 64px; }
+.deck-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.deck-title { font-size: 32px; font-weight: 800; margin: 0; }
+.deck-dl { font-weight: 600; color: var(--muted); }
+.deck-dl:hover { color: var(--ink); }
+.deck-stage { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.08); background: #fff; }
+.deck-stage img { display: block; width: 100%; height: auto; }
+.deck-btn { position: absolute; top: 0; bottom: 0; width: 18%; border: 0; background: transparent; font-size: 48px; color: rgba(0,0,0,.25); cursor: pointer; }
+.deck-btn:hover { color: rgba(0,0,0,.6); }
+.deck-btn:disabled { visibility: hidden; }
+.deck-btn.prev { left: 0; text-align: left; padding-left: 12px; }
+.deck-btn.next { right: 0; text-align: right; padding-right: 12px; }
+.deck-count { text-align: center; color: var(--muted); font-weight: 600; margin-top: 16px; }
+</style>
+<script>
+(function () {
+  var n = 1, N = 6, img = document.getElementById('deck-img'), out = document.getElementById('deck-n');
+  var prev = document.querySelector('.deck-btn.prev'), next = document.querySelector('.deck-btn.next');
+  for (var i = 2; i <= N; i++) { new Image().src = 'assets/pitch/slide-' + i + '.webp'; }
+  function go(k) {
+    n = Math.min(N, Math.max(1, k));
+    img.src = 'assets/pitch/slide-' + n + '.webp'; img.alt = 'Слайд ' + n + ' из ' + N;
+    out.textContent = n; prev.disabled = n === 1; next.disabled = n === N;
+  }
+  prev.onclick = function () { go(n - 1); }; next.onclick = function () { go(n + 1); };
+  document.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(n - 1); if (e.key === 'ArrowRight') go(n + 1); });
+  var x0 = null;
+  img.parentNode.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  img.parentNode.addEventListener('touchend', function (e) { if (x0 === null) return; var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 40) go(n + (d < 0 ? 1 : -1)); x0 = null; });
+  go(1);
+})();
+</script>
+<footer class="footer">
+  <div class="wrap">
+    <div class="brand-col">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="assets/img/logo.webp" alt="">
+        Daiyn Bol
+      </a>
+      <p class="copy">© 2026 Daiyn Bol</p>
+    </div>
+    <div>
+      <h4>Сайт</h4>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </div>
+    <div>
+      <h4>Документы</h4>
+      <ul><li><a href="offer.html">Договор оферты</a></li><li><a href="privacy.html">Политика конфиденциальности</a></li><li><a href="terms.html">Пользовательское соглашение</a></li><li><a href="blogger-offer.html">Оферта для блогеров</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/stats.js?v=20261116" defer></script>
+</body>
+</html>
