@@ -88,7 +88,7 @@
       <a class="deck-dl" href="assets/pitch/pitch-deck.pdf" target="_blank" rel="noopener">Скачать PDF</a>
     </div>
     <div class="deck-stage">
-      <img id="deck-img" src="assets/pitch/slide-1.webp" alt="Слайд 1 из 6" width="1440" height="810">
+      <img id="deck-img" src="assets/pitch/slide-1.webp?v=2" alt="Слайд 1 из 6" width="1440" height="810">
       <button class="deck-btn prev" type="button" aria-label="Предыдущий слайд">‹</button>
       <button class="deck-btn next" type="button" aria-label="Следующий слайд">›</button>
     </div>
@@ -179,10 +179,10 @@
 (function () {
   var n = 1, N = 6, img = document.getElementById('deck-img'), out = document.getElementById('deck-n');
   var prev = document.querySelector('.deck-btn.prev'), next = document.querySelector('.deck-btn.next');
-  for (var i = 2; i <= N; i++) { new Image().src = 'assets/pitch/slide-' + i + '.webp'; }
+  for (var i = 2; i <= N; i++) { new Image().src = 'assets/pitch/slide-' + i + '.webp?v=2'; }
   function go(k) {
     n = Math.min(N, Math.max(1, k));
-    img.src = 'assets/pitch/slide-' + n + '.webp'; img.alt = 'Слайд ' + n + ' из ' + N;
+    img.src = 'assets/pitch/slide-' + n + '.webp?v=2'; img.alt = 'Слайд ' + n + ' из ' + N;
     out.textContent = n; prev.disabled = n === 1; next.disabled = n === N;
   }
   prev.onclick = function () { go(n - 1); }; next.onclick = function () { go(n + 1); };
