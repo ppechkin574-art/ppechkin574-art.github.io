@@ -75,13 +75,13 @@
     </section>
     <h2 class="docs-title">Документы</h2>
     <div class="docs">
-      <a class="doc" href="assets/pitch/financial-model.xlsx" download><b>Финансовая модель</b><small>Excel · скачивается</small></a>
-      <a class="doc" href="assets/pitch/market-sizing.pdf" target="_blank" rel="noopener"><b>Размер рынка</b><small>Market Sizing · PDF</small></a>
-      <a class="doc" href="assets/pitch/tech-overview.pdf" target="_blank" rel="noopener"><b>Как устроен продукт</b><small>Tech Overview · PDF</small></a>
-      <a class="doc" href="assets/pitch/unit-economics.pdf" target="_blank" rel="noopener"><b>Экономика ученика</b><small>Unit Economics · PDF</small></a>
-      <a class="doc" href="assets/pitch/founders.pdf" target="_blank" rel="noopener"><b>Основатели</b><small>Founders · PDF</small></a>
-      <a class="doc" href="assets/pitch/cap-table.pdf" target="_blank" rel="noopener"><b>Владельцы компании</b><small>Cap Table · PDF</small></a>
-      <a class="doc" href="assets/pitch/valuation.pdf" target="_blank" rel="noopener"><b>Оценка компании</b><small>Valuation · PDF</small></a>
+      <a class="doc" href="assets/pitch/financial-model.xlsx" download><span class="doc-t"><b>Финансовая модель</b><small>Excel · скачивается</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/market-sizing.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Размер рынка</b><small>Market Sizing · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/tech-overview.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Как устроен продукт</b><small>Tech Overview · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/unit-economics.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Экономика ученика</b><small>Unit Economics · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/founders.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Основатели</b><small>Founders · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/cap-table.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Владельцы компании</b><small>Cap Table · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="doc" href="assets/pitch/valuation.pdf" target="_blank" rel="noopener"><span class="doc-t"><b>Оценка компании</b><small>Valuation · PDF</small></span><svg class="doc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 </main>
@@ -101,8 +101,11 @@
 .deck-count { text-align: center; color: var(--muted); font-weight: 600; margin-top: 16px; }
 .docs-title { font-size: 24px; font-weight: 800; margin: 48px 0 16px; }
 .docs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-.doc { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 16px; background: var(--card); color: var(--ink); }
+.doc { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border-radius: 16px; background: var(--card); color: var(--ink); }
 .doc:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.doc-t { display: flex; flex-direction: column; gap: 4px; }
+.doc-ic { flex: none; width: 36px; height: 36px; padding: 7px; border-radius: 50%; background: #fff; color: #1C8FFD; }
+.doc:hover .doc-ic { background: #1C8FFD; color: #fff; }
 .doc small { color: var(--muted); font-size: 14px; }
 .kp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
 .kp-body { background: #fff; border-radius: 20px; box-shadow: 0 8px 32px rgba(0,0,0,.08); padding: 36px; }
